@@ -54,7 +54,7 @@ All experiments designed for:
 - **OS:** Ubuntu 24.04
 - **Python:** 3.11+
 
-See individual repository READMEs for quick-start instructions, exact dependency versions, runtime estimates, and validation steps.
+See individual repository READMEs for quick-start instructions, exact dependency versions, runtime estimates, and validation steps. Compute figures above are the original experiment costs; for papers whose runnable scripts live in the canonical [Windstorm-Institute](https://github.com/Windstorm-Institute) repo or the Zenodo deposit, each repo's README states exactly what it currently contains.
 
 ## Contributing
 
