@@ -37,7 +37,7 @@ The same Clausius-inequality lens applied to gravity-adjacent physical systems. 
 | 12 | [c8-clarification-note](https://github.com/Windstorm-Labs/c8-clarification-note) | ✅ Published | [10.5281/zenodo.20041992](https://doi.org/10.5281/zenodo.20041992) | sympy + numerical — CPU (<1s) |
 | 13 | [lattice-qft-test](https://github.com/Windstorm-Labs/lattice-qft-test) | ✅ Published | [10.5281/zenodo.20057538](https://doi.org/10.5281/zenodo.20057538) | numpy + scipy.linalg.eigh — CPU (~10 min for 1+1D scan); 3+1D companion uses Nvidia GPU |
 | 14 | [escrow-spacetime](https://github.com/Windstorm-Labs/escrow-spacetime) | ✅ Published | [10.5281/zenodo.20126091](https://doi.org/10.5281/zenodo.20126091) | numpy + scipy.linalg — CPU; cross-references the lattice runs from Paper 13 (translation paper has no new compute beyond Paper 11's framework) |
-| 15 | [nesc-recipe](https://github.com/Windstorm-Labs/nesc-recipe) | ✅ Published | [10.5281/zenodo.20145106](https://doi.org/10.5281/zenodo.20145106) | numpy + scipy.linalg — CPU; 1+1D scalar field lattice at N ∈ [200, 1200]; BW-identification + Casini–BW saturation tests |
+| 15 | [nesc-recipe](https://github.com/Windstorm-Labs/nesc-recipe) | ✅ Published | [10.5281/zenodo.20145106](https://doi.org/10.5281/zenodo.20145106) | numpy + scipy.linalg — CPU; 1+1D scalar field lattice at N ∈ [200, 1200]; Paper 13 ΔK modular-Hamiltonian scripts (boost-generator moment-concentration context) — do not reproduce Paper 15 Tables 1–4 |
 | 16 | [compton-corollary](https://github.com/Windstorm-Labs/compton-corollary) | ✅ Published | [10.5281/zenodo.20163451](https://doi.org/10.5281/zenodo.20163451) | python stdlib (math.exp, math.log2) — CPU (<1s); reproduces §3 ratios table |
 ---
 
